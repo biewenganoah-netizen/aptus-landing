@@ -1,0 +1,133 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="en">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>Your App - Coming Soon</title>\
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">\
+    <style>\
+        :root \{\
+            --primary: #6366f1;\
+            --primary-dark: #4f46e5;\
+            --secondary: #8b5cf6;\
+            --accent: #06b6d4;\
+            --dark: #0f172a;\
+            --light: #f8fafc;\
+            --gray: #64748b;\
+            --card-bg: rgba(255, 255, 255, 0.05);\
+            --glass: rgba(255, 255, 255, 0.08);\
+        \}\
+\
+        * \{\
+            margin: 0;\
+            padding: 0;\
+            box-sizing: border-box;\
+        \}\
+\
+        body \{\
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;\
+            background: var(--dark);\
+            color: var(--light);\
+            overflow-x: hidden;\
+            line-height: 1.6;\
+        \}\
+\
+        .bg-animation \{\
+            position: fixed;\
+            top: 0;\
+            left: 0;\
+            width: 100%;\
+            height: 100%;\
+            z-index: -1;\
+            background: \
+                radial-gradient(ellipse at 20% 20%, rgba(99, 102, 241, 0.15) 0%, transparent 50%),\
+                radial-gradient(ellipse at 80% 80%, rgba(139, 92, 246, 0.15) 0%, transparent 50%),\
+                radial-gradient(ellipse at 50% 50%, rgba(6, 182, 212, 0.05) 0%, transparent 50%);\
+        \}\
+\
+        .bg-animation::before \{\
+            content: '';\
+            position: absolute;\
+            top: -50%;\
+            left: -50%;\
+            width: 200%;\
+            height: 200%;\
+            background: repeating-linear-gradient(\
+                0deg,\
+                transparent,\
+                transparent 40px,\
+                rgba(99, 102, 241, 0.03) 40px,\
+                rgba(99, 102, 241, 0.03) 41px\
+            );\
+            animation: gridMove 20s linear infinite;\
+        \}\
+\
+        @keyframes gridMove \{\
+            0% \{ transform: translateY(0); \}\
+            100% \{ transform: translateY(40px); \}\
+        \}\
+\
+        nav \{\
+            position: fixed;\
+            top: 0;\
+            width: 100%;\
+            padding: 1.5rem 5%;\
+            display: flex;\
+            justify-content: space-between;\
+            align-items: center;\
+            z-index: 1000;\
+            backdrop-filter: blur(20px);\
+            background: rgba(15, 23, 42, 0.7);\
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);\
+        \}\
+\
+        .logo \{\
+            font-size: 1.5rem;\
+            font-weight: 800;\
+            background: linear-gradient(135deg, var(--primary), var(--secondary));\
+            -webkit-background-clip: text;\
+            -webkit-text-fill-color: transparent;\
+            background-clip: text;\
+        \}\
+\
+        .nav-links \{\
+            display: flex;\
+            gap: 2rem;\
+            list-style: none;\
+        \}\
+\
+        .nav-links a \{\
+            color: var(--gray);\
+            text-decoration: none;\
+            font-weight: 500;\
+            transition: color 0.3s;\
+            font-size: 0.95rem;\
+        \}\
+\
+        .nav-links a:hover \{\
+            color: var(--light);\
+        \}\
+\
+        .nav-cta \{\
+            padding: 0.6rem 1.5rem;\
+            background: linear-gradient(135deg, var(--primary), var(--secondary));\
+            border: none;\
+            border-radius: 50px;\
+            color: white;\
+            font-weight: 600;\
+            cursor: pointer;\
+            transition: transform 0.3s, box-shadow 0.3s;\
+            text-decoration: none;\
+            font-size: 0.9rem;\
+        \}\
+\
+        .nav-cta:hover \{\
+            transform: translateY(-2px);\
+            box-shadow: 0 10px}
